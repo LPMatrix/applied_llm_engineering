@@ -1,0 +1,7 @@
+streamlit
+sentence-transformers
+chromadb
+groq
+requests
+beautifulsoup4
+nltk
